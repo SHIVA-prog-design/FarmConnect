@@ -464,7 +464,7 @@ export default function Dashboard() {
         <header className="mb-8 flex flex-wrap items-center justify-between gap-4">
           <div>
             <h2 className="text-4xl font-bold text-[#173B73]">
-              Dashboard
+              FarmConnect Dashboard
             </h2>
 
             <p className="mt-2 text-lg text-slate-500">
